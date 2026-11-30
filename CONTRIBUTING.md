@@ -12,6 +12,5 @@ Thanks for your interest! Issues and pull requests are welcome.
   docstring. Cite the equation of the paper a formula comes from.
 - **Style.** BlueStyle-like formatting via `.JuliaFormatter.toml` for new code;
   keep diffs focused (one concern per commit).
-- **Unregistered dependency.** The optional L2OCore interface lives in
-  `ext/L2ODLLL2OCoreExt.jl`; L2OCore is installed from GitHub through `[sources]`
-  (Julia ≥ 1.11), and CI adds it explicitly on Julia 1.10.
+- **L2OCore interface.** The optional L2OCore interface lives in
+  `ext/L2ODLLL2OCoreExt.jl`; L2OCore is a registered weak dependency.
