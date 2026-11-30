@@ -37,15 +37,6 @@ jobs:
           version: ${{ matrix.version }}
           arch: ${{ matrix.arch }}
       - uses: julia-actions/cache@v2
-      # L2OCore (weak dependency, used by the tests) is not registered yet.
-      # Julia >= 1.11 reads [sources] in Project.toml; Julia 1.10 needs it added.
-      - name: Add unregistered L2OCore (Julia 1.10)
-        if: matrix.version == '1.10'
-        shell: julia --color=yes --project=. {0}
-        run: |
-          using Pkg
-          Pkg.add(PackageSpec(url="https://github.com/LearningToOptimize/LearningToOptimize.jl",
-                              subdir="lib/L2OCore", rev="main"))
       - uses: julia-actions/julia-buildpkg@v1
       - uses: julia-actions/julia-runtest@v1
         env:
