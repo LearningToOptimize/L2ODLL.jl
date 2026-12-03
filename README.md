@@ -20,13 +20,13 @@ L2ODLL implements [Dual Lagrangian Learning for Conic Optimization](https://arxi
 
 ## Installation
 
-L2ODLL is not registered yet. Install it from GitHub on any Julia version from 1.10;
-its optional `L2OCore` interface (`L2ODLL.DLLMethod()`) uses the registered
-`L2OCore` package:
+Install L2ODLL from the General registry on any Julia version from 1.10;
+its optional `L2OCore` interface (`L2ODLL.DLLMethod()`) uses the `L2OCore`
+package:
 
 ```julia
 import Pkg
-Pkg.add(; url = "https://github.com/LearningToOptimize/L2ODLL.jl")
+Pkg.add("L2ODLL")
 Pkg.add("L2OCore")  # optional: the L2OCore interface
 ```
 

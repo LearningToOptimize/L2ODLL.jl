@@ -19,15 +19,14 @@ bound and gradient functions automatically.
 
 ## Installation
 
-L2ODLL is not registered yet. Its optional `L2OCore` interface
-([`L2ODLL.DLLMethod`](@ref)) comes from the development version of
-LearningToOptimize.jl; the registered LearningToOptimize 1.0.0 predates it. Install
-the core subpackage first, then L2ODLL, on any Julia version from 1.10:
+Install L2ODLL from the General registry on any Julia version from 1.10. Its
+optional `L2OCore` interface ([`L2ODLL.DLLMethod`](@ref)) uses the `L2OCore`
+package:
 
 ```julia
 import Pkg
-Pkg.add(; url = "https://github.com/LearningToOptimize/LearningToOptimize.jl", subdir = "lib/L2OCore")
-Pkg.add(; url = "https://github.com/LearningToOptimize/L2ODLL.jl")
+Pkg.add("L2ODLL")
+Pkg.add("L2OCore")  # optional: the L2OCore interface
 Pkg.add("JuMP")   # used by every example
 ```
 
